@@ -1,5 +1,5 @@
 ![build status](https://github.com/phydev/angio/actions/workflows/docker-image.yml/badge.svg)
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/phydev/angio?utm_source=readme&utm_medium=badge)
 ----
 
 ## Angiogenesis Project
@@ -64,6 +64,10 @@ Beware that the input file `inp001` is solely used to run the docker image with 
 ### Postprocessing tools
 
 In the folder `tools` we have scripts to postprocess the data generated with the simulations. The documentation for each script is found [here](https://github.com/phydev/angio/blob/master/tools/about.md).
+
+### Architecture
+
+[![Architecture diagram of phydev/angio](https://gitdiagram.com/phydev/angio/diagram.png)](https://gitdiagram.com/phydev/angio?utm_source=readme&utm_medium=picture)
 
 ### Publications
 
